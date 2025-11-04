@@ -1,0 +1,43 @@
+{
+  "_comment": "테이블 키워드 매핑 관리 파일",
+  "_description": "기본적으로 벡터 스토어에서 자동 추출되지만, 추가 동의어나 별칭을 정의할 수 있습니다",
+  "_usage": "이 파일은 선택적입니다. 비어있어도 자동으로 테이블명과 한글명에서 키워드를 추출합니다",
+  
+  "custom_keywords": {
+    "_comment": "테이블별 추가 키워드 정의 (동의어, 별칭 등)",
+    
+    "t_md_ptnr_m": {
+      "synonyms": ["협력업체", "협력사", "파트너", "거래처", "벤더"],
+      "description": "협력업체/파트너 마스터 테이블"
+    },
+    
+    "t_cm_auth_menu_m": {
+      "synonyms": ["메뉴", "권한메뉴", "메뉴권한"],
+      "description": "권한메뉴 기본 테이블"
+    },
+    
+    "t_cm_user_ptnr_m": {
+      "synonyms": ["사용자", "유저", "회원"],
+      "description": "사용자 정보 테이블"
+    },
+    
+    "t_iv_txbl_m": {
+      "synonyms": ["세금계산서", "계산서", "세금", "인보이스"],
+      "description": "세금계산서 기본 테이블"
+    },
+    
+    "t_po_po_m": {
+      "synonyms": ["발주", "구매", "발주서", "PO", "purchase"],
+      "description": "발주 기본 테이블"
+    }
+  },
+  
+  "keyword_rules": {
+    "_comment": "키워드 매칭 규칙 설정",
+    "min_keyword_length": 2,
+    "enable_partial_match": true,
+    "enable_fuzzy_match": false,
+    "match_priority": ["직접명시", "완전일치", "부분일치"]
+  }
+}
+

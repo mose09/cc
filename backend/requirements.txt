@@ -1,0 +1,14 @@
+chromadb
+fastapi
+mcp>=1.0.0
+numpy
+psycopg2-binary
+psutil
+pydantic
+python-dotenv
+python-multipart
+rank-bm25
+requests
+sentence-transformers
+sqlalchemy
+uvicorn[standard]
